@@ -1,0 +1,16 @@
+# ArgoCD generated files
+argocd-credentials.txt
+argocd-app.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
